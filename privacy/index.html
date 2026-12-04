@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية · سَمْت | Samt Privacy Policy</title>
+<meta name="description" content="سياسة الخصوصية لتطبيق سَمْت: لا حسابات، لا إعلانات، لا تتبّع. Privacy policy of the Samt app: no accounts, no ads, no tracking.">
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F6F1E6;
+    --surface: #FFFDF8;
+    --ink: #1E2A28;
+    --muted: #55625F;
+    --line: #E3DCCB;
+    --teal: #0F4C45;
+    --teal-deep: #0A2E2A;
+    --gold: #B88A2E;
+    --gold-soft: #F3E7C9;
+    --link: #0F4C45;
+    --head-ink: #F6F1E6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0C1715;
+      --surface: #13221F;
+      --ink: #E9E3D4;
+      --muted: #A3ADA9;
+      --line: #24352F;
+      --teal: #0F4C45;
+      --teal-deep: #0A2E2A;
+      --gold: #D9B25F;
+      --gold-soft: #2A2716;
+      --link: #8FD3C4;
+      --head-ink: #F6F1E6;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Almarai", system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+  }
+  [dir="ltr"] { line-height: 1.6; }
+  a { color: var(--link); text-underline-offset: 3px; }
+  a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; border-radius: 4px; }
+
+  header.top {
+    background: linear-gradient(160deg, var(--teal) 0%, var(--teal-deep) 100%);
+    color: var(--head-ink);
+    padding: 28px 16px 24px;
+  }
+  .wrap { max-width: 760px; margin: 0 auto; }
+  .brand { display: flex; align-items: center; gap: 14px; }
+  .brand svg { flex: none; width: 48px; height: 48px; }
+  .brand h1 { margin: 0; font-size: 24px; font-weight: 800; line-height: 1.3; }
+  .brand p { margin: 2px 0 0; font-size: 14px; opacity: .85; }
+  nav.lang { margin-top: 18px; display: flex; gap: 8px; flex-wrap: wrap; }
+  nav.lang a {
+    color: var(--head-ink);
+    text-decoration: none;
+    border: 1px solid rgba(246, 241, 230, .35);
+    border-radius: 999px;
+    padding: 6px 16px;
+    font-size: 15px;
+  }
+  nav.lang a:hover { background: rgba(246, 241, 230, .12); }
+
+  main { padding: 0 16px 40px; }
+  section.lang-block { padding-top: 28px; }
+  section.lang-block + section.lang-block { border-top: 1px solid var(--line); margin-top: 40px; }
+  .lang-block > h2 { font-size: 22px; font-weight: 800; margin: 0 0 4px; }
+  .date { color: var(--muted); font-size: 14px; margin: 0 0 20px; }
+
+  .summary {
+    background: var(--gold-soft);
+    border-inline-start: 4px solid var(--gold);
+    border-radius: 12px;
+    padding: 16px 18px;
+    margin: 0 0 8px;
+  }
+  .summary h3 { margin: 0 0 8px; font-size: 18px; }
+  .summary ul { margin: 0; padding-inline-start: 20px; }
+  .summary li { margin: 4px 0; }
+
+  h3 { font-size: 19px; font-weight: 800; margin: 32px 0 8px; color: var(--ink); }
+  h3::before {
+    content: "";
+    display: inline-block;
+    width: 9px; height: 9px;
+    background: var(--gold);
+    transform: rotate(45deg);
+    margin-inline-end: 10px;
+    vertical-align: 3px;
+  }
+  .summary h3::before { display: none; }
+  p, li { overflow-wrap: anywhere; }
+  ul { padding-inline-start: 22px; }
+  li { margin: 6px 0; }
+  .note { color: var(--muted); font-size: 15px; }
+  code, .host { font-family: ui-monospace, Consolas, monospace; font-size: .88em; direction: ltr; unicode-bidi: isolate; }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.6; }
+  th, td { text-align: start; vertical-align: top; padding: 12px; border-bottom: 1px solid var(--line); }
+  th { font-size: 13px; color: var(--muted); font-weight: 700; background: var(--bg); }
+  tr:last-child td { border-bottom: 0; }
+  td:first-child { font-weight: 700; }
+  td .host { display: block; font-weight: 400; color: var(--muted); margin-top: 2px; }
+  [dir="rtl"] td .host { text-align: right; }
+
+  @media (max-width: 640px) {
+    thead { display: none; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    tr { border-bottom: 1px solid var(--line); padding: 10px 0; }
+    tr:last-child { border-bottom: 0; }
+    td { border: 0; padding: 4px 14px; }
+    td[data-label]::before {
+      content: attr(data-label);
+      display: block;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    td:first-child { font-size: 16px; padding-top: 6px; }
+  }
+
+  footer { color: var(--muted); font-size: 14px; text-align: center; padding: 24px 16px 40px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <svg viewBox="0 0 48 48" aria-hidden="true">
+        <g fill="none" stroke="#D9B25F" stroke-width="1.6">
+          <rect x="12" y="12" width="24" height="24" fill="#F6F1E6" stroke="none"/>
+          <rect x="12" y="12" width="24" height="24" fill="#F6F1E6" stroke="none" transform="rotate(45 24 24)"/>
+          <circle cx="24" cy="24" r="5" fill="#D9B25F" stroke="none"/>
+          <circle cx="24" cy="24" r="22" opacity=".45"/>
+        </g>
+      </svg>
+      <div>
+        <h1>سَمْت · Samt</h1>
+        <p>سياسة الخصوصية · Privacy Policy</p>
+      </div>
+    </div>
+    <nav class="lang" aria-label="Language">
+      <a href="#ar" hreflang="ar">العربية</a>
+      <a href="#en" hreflang="en" lang="en">English</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+<!-- ============================== العربية ============================== -->
+<section id="ar" class="lang-block" lang="ar" dir="rtl">
+  <h2>سياسة الخصوصية لتطبيق «سَمْت»</h2>
+  <p class="date">تاريخ السريان: 2 ديسمبر 2026 · التطبيق من تطوير Halawa Tech · معرّف الحزمة <code>com.halawatech.samt</code></p>
+
+  <div class="summary">
+    <h3>الخلاصة</h3>
+    <ul>
+      <li>التطبيق مجاني، <strong>بلا حسابات ولا إعلانات ولا تحليلات ولا تتبّع ولا تقارير أعطال</strong>.</li>
+      <li>ليس لنا خادم يستقبل بياناتك. كل ما تضعه في التطبيق (الإعدادات، المدينة، العلامات، الكتب، الدروس) <strong>يبقى على هاتفك</strong>.</li>
+      <li>بعض الميزات تحتاج الإنترنت، فيطلب التطبيق من خدمات عامة ما تحتاجه الميزة فقط، مثل موقع مقرّب إلى نحو 1 كم لجلب الطقس. وكأي طلب على الإنترنت، ترى تلك الخدمة عنوان IP الخاص بك.</li>
+      <li>لا نبيع بيانات ولا نشاركها مع أحد، فنحن لا نجمعها أصلاً.</li>
+    </ul>
+  </div>
+
+  <h3>ما يحفظه التطبيق على هاتفك</h3>
+  <p>تُحفظ هذه الأشياء داخل مساحة التطبيق على هاتفك فقط، ولا تُرسل إلينا:</p>
+  <ul>
+    <li><strong>المدينة:</strong> اسمها وإحداثياتها. إن اخترت «استخدم موقعي» يُقرَّب الموقع إلى منزلتين عشريتين (نحو 1 كم) قبل حفظه، ولا يُحفظ الموقع الدقيق أبداً.</li>
+    <li><strong>الإعدادات:</strong> طريقة الحساب، تعديل المواقيت، دقائق الإقامة، اللغة، المظهر، إعدادات الأذان والودجت والخطوط.</li>
+    <li><strong>القراءة:</strong> آخر صفحة قرأتها، وعلاماتك على الآيات، وتقدّمك في الأذكار (يُحفظ ساعات قليلة).</li>
+    <li><strong>ملفات تضيفها بنفسك:</strong> كتب PDF في «مكتبتي»، وأصوات أذان من هاتفك. تختارها أنت من منتقي الملفات، فتُنسخ نسخة منها إلى التطبيق.</li>
+    <li><strong>الدروس</strong> (في النسخ التي فيها «دروسي»): تسجيلاتك الصوتية ونصّها. التحويل من صوت إلى نص يجري <strong>على هاتفك</strong> بنموذج Whisper، فلا يخرج الصوت ولا النص من الهاتف.</li>
+    <li><strong>ملفات منزَّلة ومؤقتة:</strong> صفحات المصحف المصوّرة، ونموذج تفريغ الدروس، ونسخ مؤقتة من التفسير وقوائم التلاوة وآخر طقس، لتعمل دون إنترنت ولتقليل الطلبات.</li>
+    <li><strong>بيانات الودجت والأذان:</strong> جدول المواقيت لأيام قادمة وآخر قراءة للطقس، ليعمل الودجت والأذان والتطبيق مغلق.</li>
+  </ul>
+  <p class="note">إن كان النسخ الاحتياطي في أندرويد مفعّلاً على هاتفك، فقد ينسخ أندرويد بيانات التطبيق إلى حسابك في Google ويعيدها عند تثبيته على هاتف جديد. هذا يجري بين هاتفك وحسابك في Google، ولا نصل إليه، وتتحكم فيه من إعدادات الهاتف.</p>
+
+  <h3>ما يخرج من هاتفك ولمن</h3>
+  <p>لا يرسل التطبيق اسمك ولا بريدك ولا معرّفاً لجهازك ولا لك إلى أي جهة. هذه كل الخدمات التي يتصل بها، ولا يتصل بأي منها إلا حين تحتاج ميزتُها ذلك. كل الاتصالات مشفّرة (HTTPS)، وكل خدمة ترى عنوان IP الخاص بك ونوع الطلب كما في أي اتصال بالإنترنت.</p>
+  <div class="card">
+    <table>
+      <thead>
+        <tr><th>الخدمة</th><th>لماذا</th><th>ما يُرسل</th><th>سياستها</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="الخدمة">Open-Meteo <span class="host">api.open-meteo.com</span></td>
+          <td data-label="لماذا">الطقس في تبويب الطقس. وإن وضعت ودجت «مواقيت الصلاة» على الشاشة، يحدّث الودجت الطقس بنفسه نحو مرة في الساعة ولو كان التطبيق مغلقاً.</td>
+          <td data-label="ما يُرسل">إحداثيات مدينتك مقرّبة إلى منزلتين عشريتين (نحو 1 كم).</td>
+          <td data-label="سياستها"><a href="https://open-meteo.com/en/terms">شروط Open-Meteo</a></td>
+        </tr>
+        <tr>
+          <td data-label="الخدمة">Open-Meteo Geocoding <span class="host">geocoding-api.open-meteo.com</span></td>
+          <td data-label="لماذا">البحث عن مدينة باسمها.</td>
+          <td data-label="ما يُرسل">ما تكتبه في خانة البحث، ولغة التطبيق.</td>
+          <td data-label="سياستها"><a href="https://open-meteo.com/en/terms">شروط Open-Meteo</a></td>
+        </tr>
+        <tr>
+          <td data-label="الخدمة">خدمة المواقع في هاتفك (Google)</td>
+          <td data-label="لماذا">حين تختار «استخدم موقعي»: تحديد الموقع، ثم معرفة اسم مدينتك بخدمة تسمية المواقع في أندرويد.</td>
+          <td data-label="ما يُرسل">لتسمية المدينة: الإحداثيات مقرّبة (نحو 1 كم). أما تحديد الموقع نفسه فتديره خدمات Google في هاتفك حسب إعداداته.</td>
+          <td data-label="سياستها"><a href="https://policies.google.com/privacy">خصوصية Google</a></td>
+        </tr>
+        <tr>
+          <td data-label="الخدمة">OpenStreetMap عبر خوادم Overpass <span class="host">overpass-api.de · overpass.private.coffee · overpass.kumi.systems</span></td>
+          <td data-label="لماذا">«أقرب مسجد»، فقط حين تفتح هذه الشاشة. تُجرَّب الخوادم بالترتيب حتى يجيب أحدها.</td>
+          <td data-label="ما يُرسل">موقعك مقرّباً إلى ثلاث منازل عشرية (نحو 100 م) ونطاق البحث. الموقع الدقيق يُستعمل لحظتها لحساب المسافات على هاتفك ولا يُحفظ.</td>
+          <td data-label="سياستها"><a href="https://wiki.openstreetmap.org/wiki/Overpass_API">عن Overpass وخوادمه</a> · <a href="https://osmfoundation.org/wiki/Privacy_Policy">خصوصية OpenStreetMap</a></td>
+        </tr>
+        <tr>
+          <td data-label="الخدمة">Quran.com <span class="host">api.quran.com · verses.quran.com</span></td>
+          <td data-label="لماذا">التفسير والاستماع إلى التلاوة. نص المصحف نفسه داخل التطبيق ولا يُطلب من الإنترنت.</td>
+          <td data-label="ما يُرسل">رقم السورة والآية، والتفسير أو القارئ الذي اخترته.</td>
+          <td data-label="سياستها"><a href="https://quran.com/privacy">خصوصية Quran.com</a></td>
+        </tr>
+        <tr>
+          <td data-label="الخدمة">GitHub <span class="host">github.com (Releases)</span></td>
+          <td data-label="لماذا">تنزيل صور صفحات المصحف مرة واحدة، إن اخترت عرض «صورة المصحف».</td>
+          <td data-label="ما يُرسل">طلب الملفات فقط.</td>
+          <td data-label="سياستها"><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">خصوصية GitHub</a></td>
+        </tr>
+        <tr>
+          <td data-label="الخدمة">Hugging Face <span class="host">huggingface.co</span></td>
+          <td data-label="لماذا">تنزيل نموذج تحويل الكلام إلى نص مرة واحدة، إن استعملت «دروسي».</td>
+          <td data-label="ما يُرسل">طلب ملف النموذج فقط. تسجيلاتك لا تُرسل.</td>
+          <td data-label="سياستها"><a href="https://huggingface.co/privacy">خصوصية Hugging Face</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p><strong>تطبيقات أخرى تفتحها أنت:</strong></p>
+  <ul>
+    <li><strong>الخرائط:</strong> زر «التوجّه إليه» يفتح خرائط Google بإحداثيات المسجد. وإن لم يجد التطبيق مساجد واخترت البحث في تطبيق الخرائط، يُمرَّر إليه موقعك ليبحث حولك.</li>
+    <li><strong>المشاركة:</strong> حين تشارك آية أو ذكراً أو نص درس أو التطبيق نفسه، تُفتح قائمة المشاركة في هاتفك وتختار أنت أين يذهب.</li>
+    <li><strong>التواصل:</strong> أزرار البريد والهاتف في «عن التطبيق» تفتح تطبيق البريد أو الاتصال.</li>
+  </ul>
+  <p class="note">ما يحدث بعد ذلك داخل تلك التطبيقات يخضع لسياساتها هي.</p>
+
+  <h3>الأذونات ولماذا يطلبها التطبيق</h3>
+  <ul>
+    <li><strong>الموقع (أثناء استخدام التطبيق فقط):</strong> لحساب المواقيت لمدينتك، واتجاه القبلة، وأقرب مسجد. لا يطلب التطبيق موقعك في الخلفية. يمكنك رفضه واختيار مدينتك بالبحث.</li>
+    <li><strong>الإشعارات:</strong> لإشعار الأذان، وإشعار يظهر أثناء تسجيل درس أو تفريغه.</li>
+    <li><strong>المنبّهات الدقيقة والتشغيل بعد إعادة تشغيل الهاتف:</strong> ليأتي الأذان في وقته بالدقيقة، ولتُعاد جدولته بعد إعادة تشغيل الهاتف أو تغيّر الساعة، وليتحدّث الودجت.</li>
+    <li><strong>الخدمات المقدّمة (foreground services):</strong> لتشغيل صوت الأذان مع زر «إيقاف» في الإشعار، ولإكمال تسجيل الدرس وتفريغه والشاشة مطفأة.</li>
+    <li><strong>الميكروفون:</strong> <strong>نسخة Google Play لا تطلبه ولا تستعمله.</strong> في نسخ التجربة التي فيها «دروسي» فقط: حين تضغط أنت لتسجيل درس، ويبقى التسجيل على هاتفك.</li>
+    <li><strong>الإنترنت وحالة الشبكة:</strong> للميزات المذكورة في الجدول أعلاه، ولمتابعة التنزيلات.</li>
+    <li><strong>الاهتزاز، وإبقاء الجهاز مستيقظاً، وضبط الصوت:</strong> لاهتزاز العدّاد والأذان، ولتشغيل الأذان بصوت المنبّه، ولإبقاء الشاشة مضاءة أثناء القراءة.</li>
+    <li><strong>الحساسات</strong> (لا تحتاج إذناً): البوصلة لاتجاه القبلة، وحساسا الحركة والقرب لإسكات الأذان حين تقلب الهاتف على وجهه. لا تُحفظ قراءاتها ولا تُرسل.</li>
+    <li><strong>الملفات:</strong> لا يطلب التطبيق الوصول إلى ملفاتك. حين تضيف كتاباً أو صوت أذان تختار الملف بنفسك.</li>
+  </ul>
+
+  <h3>الأطفال</h3>
+  <p>التطبيق مناسب لكل الأعمار، ولا يجمع بيانات من أحد، صغيراً كان أو كبيراً، ولا يحوي إعلانات ولا مشتريات.</p>
+
+  <h3>حذف بياناتك</h3>
+  <p>كل بياناتك على هاتفك، ولا توجد لك بيانات على أي خادم لنا. لحذفها كلها: احذف التطبيق، أو امسح بياناته من إعدادات الهاتف (التطبيقات ← سَمْت ← التخزين ← مسح البيانات). ويمكنك حذف كتاب أو درس أو صفحات المصحف المنزّلة من داخل التطبيق بضغطة طويلة.</p>
+
+  <h3>التغييرات على هذه السياسة</h3>
+  <p>إن أضفنا ميزة تغيّر ما يخرج من هاتفك، نحدّث هذه الصفحة وتاريخ السريان أعلاها قبل نشر النسخة التي فيها الميزة.</p>
+
+  <h3>التواصل</h3>
+  <p>لأي سؤال عن الخصوصية: Halawa Tech، عمّان، الأردن · <a href="mailto:abedhalawatech@gmail.com" dir="ltr">abedhalawatech@gmail.com</a></p>
+</section>
+
+<!-- ============================== English ============================== -->
+<section id="en" class="lang-block" lang="en" dir="ltr">
+  <h2>Privacy Policy for Samt</h2>
+  <p class="date">Effective date: 2 December 2026 · Developed by Halawa Tech · Package <code>com.halawatech.samt</code></p>
+
+  <div class="summary">
+    <h3>In short</h3>
+    <ul>
+      <li>Samt is free, with <strong>no accounts, no ads, no analytics, no tracking and no crash reporting</strong>.</li>
+      <li>We have no server that receives your data. Everything you put in the app (settings, city, bookmarks, books, lessons) <strong>stays on your phone</strong>.</li>
+      <li>Some features need the internet. For those, the app asks public services for only what the feature needs, such as a location rounded to about 1 km to get the weather. As with any internet request, that service sees your IP address.</li>
+      <li>We do not sell or share data with anyone, because we do not collect it.</li>
+    </ul>
+  </div>
+
+  <h3>What the app keeps on your phone</h3>
+  <p>These stay inside the app's own storage on your phone and are never sent to us:</p>
+  <ul>
+    <li><strong>Your city:</strong> its name and coordinates. If you choose "Use my location", the position is rounded to two decimal places (about 1 km) before it is saved. The precise location is never stored.</li>
+    <li><strong>Settings:</strong> calculation method, time adjustments, iqama minutes, language, appearance, adhan, widget and font choices.</li>
+    <li><strong>Reading:</strong> the last page you read, your verse bookmarks, and your progress in the adhkar (kept for a few hours).</li>
+    <li><strong>Files you add yourself:</strong> PDF books in "My library" and adhan sounds from your phone. You pick them in the file picker, and a copy is kept in the app.</li>
+    <li><strong>Lessons</strong> (in versions that include "My lessons"): your voice recordings and their text. Speech-to-text runs <strong>on your phone</strong> with a Whisper model, so neither the audio nor the text leaves the phone.</li>
+    <li><strong>Downloaded and cached files:</strong> the mushaf page images, the lesson transcription model, and temporary copies of tafsir, recitation lists and the latest weather, so the app works offline and makes fewer requests.</li>
+    <li><strong>Widget and adhan data:</strong> the prayer schedule for the coming days and the latest weather reading, so the widget and the adhan work while the app is closed.</li>
+  </ul>
+  <p class="note">If Android backup is turned on for your phone, Android may copy the app's data to your Google account and restore it on a new phone. That happens between your phone and your Google account; we have no access to it, and you control it in your phone's settings.</p>
+
+  <h3>What leaves your phone, and to whom</h3>
+  <p>The app never sends your name, email, a device identifier or a user identifier to anyone. These are all the services it contacts, and only when the feature that needs them is used. All connections are encrypted (HTTPS), and each service sees your IP address and the request itself, as with any internet connection.</p>
+  <div class="card">
+    <table>
+      <thead>
+        <tr><th>Service</th><th>Why</th><th>What is sent</th><th>Its policy</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td data-label="Service">Open-Meteo <span class="host">api.open-meteo.com</span></td>
+          <td data-label="Why">The Weather tab. If you place the "Prayer times" widget on your home screen, the widget refreshes the weather itself about once an hour, even when the app is closed.</td>
+          <td data-label="What is sent">Your city's coordinates rounded to two decimal places (about 1 km).</td>
+          <td data-label="Its policy"><a href="https://open-meteo.com/en/terms">Open-Meteo terms</a></td>
+        </tr>
+        <tr>
+          <td data-label="Service">Open-Meteo Geocoding <span class="host">geocoding-api.open-meteo.com</span></td>
+          <td data-label="Why">Searching for a city by name.</td>
+          <td data-label="What is sent">What you type in the search box, and the app's language.</td>
+          <td data-label="Its policy"><a href="https://open-meteo.com/en/terms">Open-Meteo terms</a></td>
+        </tr>
+        <tr>
+          <td data-label="Service">Your phone's location services (Google)</td>
+          <td data-label="Why">When you choose "Use my location": finding your position, then naming your city with Android's geocoder.</td>
+          <td data-label="What is sent">For naming the city: the rounded coordinates (about 1 km). Finding the position itself is handled by Google services on your phone, according to its settings.</td>
+          <td data-label="Its policy"><a href="https://policies.google.com/privacy">Google privacy</a></td>
+        </tr>
+        <tr>
+          <td data-label="Service">OpenStreetMap via Overpass servers <span class="host">overpass-api.de · overpass.private.coffee · overpass.kumi.systems</span></td>
+          <td data-label="Why">"Nearest mosque", only when you open that screen. The servers are tried in turn until one answers.</td>
+          <td data-label="What is sent">Your position rounded to three decimal places (about 100 m) and the search radius. The precise position is used on the spot to measure distances on your phone and is not stored.</td>
+          <td data-label="Its policy"><a href="https://wiki.openstreetmap.org/wiki/Overpass_API">About Overpass and its servers</a> · <a href="https://osmfoundation.org/wiki/Privacy_Policy">OpenStreetMap privacy</a></td>
+        </tr>
+        <tr>
+          <td data-label="Service">Quran.com <span class="host">api.quran.com · verses.quran.com</span></td>
+          <td data-label="Why">Tafsir and listening to recitation. The Quran text itself is inside the app and is not fetched.</td>
+          <td data-label="What is sent">The surah and verse number, and the tafsir or reciter you chose.</td>
+          <td data-label="Its policy"><a href="https://quran.com/privacy">Quran.com privacy</a></td>
+        </tr>
+        <tr>
+          <td data-label="Service">GitHub <span class="host">github.com (Releases)</span></td>
+          <td data-label="Why">A one-time download of the mushaf page images, if you choose the "Mushaf image" view.</td>
+          <td data-label="What is sent">The file request only.</td>
+          <td data-label="Its policy"><a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy</a></td>
+        </tr>
+        <tr>
+          <td data-label="Service">Hugging Face <span class="host">huggingface.co</span></td>
+          <td data-label="Why">A one-time download of the speech-to-text model, if you use "My lessons".</td>
+          <td data-label="What is sent">The model file request only. Your recordings are never sent.</td>
+          <td data-label="Its policy"><a href="https://huggingface.co/privacy">Hugging Face privacy</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p><strong>Other apps you open yourself:</strong></p>
+  <ul>
+    <li><strong>Maps:</strong> "Directions" opens Google Maps with the mosque's coordinates. If no mosques are found and you choose to search in your maps app, your position is passed to it so it can search around you.</li>
+    <li><strong>Sharing:</strong> when you share a verse, a dhikr, a lesson's text or the app itself, your phone's share menu opens and you choose where it goes.</li>
+    <li><strong>Contact:</strong> the email and phone buttons in "About" open your email or phone app.</li>
+  </ul>
+  <p class="note">What happens inside those apps is governed by their own policies.</p>
+
+  <h3>Permissions, and why</h3>
+  <ul>
+    <li><strong>Location (only while the app is in use):</strong> prayer times for your city, the qibla direction, and the nearest mosque. The app never asks for background location. You can decline and pick your city by searching instead.</li>
+    <li><strong>Notifications:</strong> the adhan notification, and a notification while a lesson is being recorded or transcribed.</li>
+    <li><strong>Exact alarms and starting after a restart:</strong> so the adhan comes on the minute, is scheduled again after the phone restarts or the clock changes, and the widget stays current.</li>
+    <li><strong>Foreground services:</strong> to play the adhan with a "Stop" button in the notification, and to finish recording or transcribing a lesson with the screen off.</li>
+    <li><strong>Microphone:</strong> <strong>the Google Play version does not ask for it or use it.</strong> Only in test versions that include "My lessons": when you tap to record a lesson, and the recording stays on your phone.</li>
+    <li><strong>Internet and network state:</strong> for the services in the table above, and to resume downloads.</li>
+    <li><strong>Vibration, keeping the device awake, and audio settings:</strong> for counter and adhan vibration, playing the adhan at alarm volume, and keeping the screen on while you read.</li>
+    <li><strong>Sensors</strong> (no permission needed): the compass for the qibla, and the motion and proximity sensors to silence the adhan when you turn the phone face down. Their readings are neither stored nor sent.</li>
+    <li><strong>Files:</strong> the app does not ask for access to your files. When you add a book or an adhan sound, you pick the file yourself.</li>
+  </ul>
+
+  <h3>Children</h3>
+  <p>The app is suitable for all ages. It collects no data from anyone, young or old, and has no ads and no purchases.</p>
+
+  <h3>Deleting your data</h3>
+  <p>All your data is on your phone; none of it is on a server of ours. To delete all of it, uninstall the app or clear its data in your phone's settings (Apps → Samt → Storage → Clear data). Inside the app you can also delete a book, a lesson or the downloaded mushaf pages with a long press.</p>
+
+  <h3>Changes to this policy</h3>
+  <p>If we add a feature that changes what leaves your phone, we will update this page and its effective date before releasing the version with that feature.</p>
+
+  <h3>Contact</h3>
+  <p>For any privacy question: Halawa Tech, Amman, Jordan · <a href="mailto:abedhalawatech@gmail.com">abedhalawatech@gmail.com</a></p>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a href="../">سَمْت · Samt</a> · <span dir="ltr">2026</span>
+    <br><span class="note">تستعمل هذه الصفحة خط Almarai من Google Fonts. · This page loads the Almarai font from Google Fonts.</span>
+  </div>
+</footer>
+
+</body>
+</html>
